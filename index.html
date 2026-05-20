@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ECD Engenharia | Projetos e Fiscalização</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1e293b; /* Azul escuro corporativo */
+            --accent: #0284c7;  /* Azul engenharia */
+            --text: #334155;
+            --light: #f8fafc;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; color: var(--text); line-height: 1.6; background-color: #fff; }
+        
+        /* Cabeçalho */
+        header { background: #fff; box-shadow: 0 2px 4px rgba(0,0,0,0.05); position: fixed; width: 100%; top: 0; z-index: 1000; }
+        .nav-container { max-width: 1100px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; padding: 1.5rem 2rem; }
+        .logo { font-weight: 700; font-size: 1.3rem; color: var(--primary); letter-spacing: -0.5px; }
+        .logo span { color: var(--accent); }
+        nav a { text-decoration: none; color: var(--text); margin-left: 2rem; font-weight: 500; font-size: 0.95rem; transition: color 0.2s; }
+        nav a:hover { color: var(--accent); }
+
+        /* Secção Principal (Hero) */
+        .hero { padding: 10rem 2rem 6rem 2rem; background: linear-gradient(135deg, #f1f5f9 0%, #fff 100%); text-align: center; }
+        .hero-container { max-width: 800px; margin: 0 auto; }
+        .hero h1 { font-size: 2.8rem; color: var(--primary); font-weight: 700; line-height: 1.2; margin-bottom: 1.5rem; }
+        .hero p { font-size: 1.2rem; margin-bottom: 2.5rem; color: #64748b; }
+        .btn { display: inline-block; background: var(--accent); color: #fff; padding: 0.8rem 2rem; text-decoration: none; border-radius: 6px; font-weight: 600; transition: background 0.2s; }
+        .btn:hover { background: #0369a1; }
+
+        /* Secções Gerais */
+        .section { padding: 5rem 2rem; max-width: 1100px; margin: 0 auto; }
+        .section-title { text-align: center; font-size: 2rem; color: var(--primary); margin-bottom: 3rem; font-weight: 700; }
+        
+        /* Serviços */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
+        .card { background: var(--light); padding: 2.5rem 2rem; border-radius: 8px; border: 1px solid #e2e8f0; transition: transform 0.2s; }
+        .card:hover { transform: translateY(-4px); }
+        .card h3 { color: var(--primary); margin-bottom: 1rem; font-size: 1.25rem; }
+        .card ul { list-style: none; }
+        .card ul li { margin-bottom: 0.5rem; position: relative; padding-left: 1.2rem; font-size: 0.95rem; }
+        .card ul li::before { content: "→"; position: absolute; left: 0; color: var(--accent); }
+
+        /* Sobre Mim / Rodapé */
+        .about-content { max-width: 700px; margin: 0 auto; text-align: center; font-size: 1.1rem; }
+        .divider { height: 1px; background: #e2e8f0; margin: 4rem 0; }
+        footer { background: var(--primary); color: #94a3b8; text-align: center; padding: 3rem 2rem; font-size: 0.9rem; }
+        footer a { color: #fff; text-decoration: none; }
+        
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            nav { display: none; } /* Simplificação para mobile */
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <div class="logo">ECD<span>ENGENHARIA</span></div>
+            <nav>
+                <a href="#servicos">Serviços</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#contactos">Contactos</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-container">
+            <h1>Projetos de Engenharia e Coordenação Técnica com Rigor e Confiança</h1>
+            <p>Soluções completas em engenharia civil, gestão de infraestruturas, licenciamento comercial e fiscalização de obras.</p>
+            <a href="#contactos" class="btn">Pedir Contacto Técnico</a>
+        </div>
+    </section>
+
+    <section id="servicos" class="section">
+        <h2 class="section-title">Serviços de Engenharia</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Projetos de Especialidades</h3>
+                <ul>
+                    <li>Dimensionamento de Estruturas (Betão e Aço)</li>
+                    <li>Redes de Águas e Saneamento</li>
+                    <li>Consultoria Técnica e Pareceres</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Gestão e Licenciamento</h3>
+                <ul>
+                    <li>Coordenação de Infraestruturas e Logística</li>
+                    <li>Licenciamento de Espaços Comerciais e Eventos</li>
+                    <li>Instalações e Estruturas Temporárias</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Direção e Fiscalização</h3>
+                <ul>
+                    <li>Fiscalização Ativa e Controlo de Qualidade</li>
+                    <li>Reabilitação de Coberturas e Patologias</li>
+                    <li>Segurança e Saúde no Trabalho</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <section id="sobre" class="section">
+        <h2 class="section-title">Sobre a ECD Engenharia</h2>
+        <div class="about-content">
+            <p>Com uma sólida experiência no setor da construção, reabilitação e gestão de infraestruturas complexas, a ECD Engenharia foca-se em entregar soluções técnicas otimizadas, garantindo o cumprimento rigoroso dos prazos, normas legais e padrões de segurança em vigor em Portugal.</p>
+        </div>
+    </section>
+
+    <footer id="contactos">
+        <div class="section-title" style="color: #fff; margin-bottom: 1.5rem;">Fale Conigo</div>
+        <p style="margin-bottom: 2rem; color: #cbd5e1;">Tem um projeto ou precisa de uma validação técnica? Envie um email.</p>
+        <!-- Altere o email abaixo para o seu email real do Gmail -->
+        <p style="font-size: 1.2rem; font-weight: 600; margin-bottom: 3rem;"><a href="mailto:o-seu-email@gmail.com">o-seu-email@gmail.com</a></p>
+        <p>&copy; 2026 ECD Engenharia. Inscrição na Ordem dos Engenheiros.</p>
+    </footer>
+
+</body>
+</html>
